@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Neeraj Saini — Software Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E7490,100:22D3EE&height=180&section=header&text=Neeraj%20Saini&fontColor=FFFFFF&fontSize=46&animation=fadeIn&fontAlignY=39&desc=Software%20Engineer%20%7C%20Backend%20%26%20AI%20Systems&descSize=15&descAlignY=65" />
+<img width="100%" alt="Neeraj Saini — Software Engineer | Backend systems, distributed architecture, AI" src="assets/profile-banner.svg" />
 
 ## Engineering systems that connect data, software, and the real world.
 
@@ -75,6 +75,5 @@ I'm a software engineer with experience across enterprise backend systems, autom
 
 Have an interesting engineering problem or open-source idea? [Let's connect.](https://www.linkedin.com/in/neerajsaini07/)
 
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E7490,100:22D3EE&height=90&section=footer" />
 
 </div>
