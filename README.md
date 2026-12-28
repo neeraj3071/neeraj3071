@@ -1,235 +1,69 @@
-<!-- ╔══════════════════════════════════════════════════════════════╗ -->
-<!-- 🚀 NEERAJ SAINI - GITHUB PROFILE                              -->
-<!-- ╚══════════════════════════════════════════════════════════════╝ -->
+<div align="center">
+
+<img width="100%" alt="Neeraj Saini — Software Engineer" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E7490,100:22D3EE&height=180&section=header&text=Neeraj%20Saini&fontColor=FFFFFF&fontSize=46&animation=fadeIn&fontAlignY=39&desc=Software%20Engineer%20%7C%20Backend%20%26%20AI%20Systems&descSize=15&descAlignY=65" />
+
+## Engineering systems that connect data, software, and the real world.
+
+Backend engineering · Distributed systems · AI engineering · Connected vehicles
+
+<a href="https://neerajsaini-portfolio.netlify.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=vercel&logoColor=white"></a>
+<a href="https://www.linkedin.com/in/neerajsaini07/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0969DA?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+<a href="https://github.com/neeraj3071?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-30363D?style=for-the-badge&logo=github&logoColor=white"></a>
+
+</div>
+
+## About me
+
+I'm a software engineer with experience across enterprise backend systems, automotive software, and applied research. I enjoy turning complex workflows into reliable, developer-friendly products.
+
+- **Today:** Building digital tools and exploring AI-powered engineering workflows.
+- **Previously:** Software Development Engineer at Reliance Jio, building and improving 30+ microservices; Graduate Research Assistant at the University of Michigan–Dearborn.
+- **Education:** M.S. in Computer and Information Science, University of Michigan–Dearborn · GPA **3.96/4.00**.
+- **Interests:** Event-driven architecture, real-time data, distributed systems, and AI agents.
+
+## Selected projects
+
+| Project | What it does | Core technologies |
+|:--|:--|:--|
+| 🧠 **[NexusAI](https://github.com/neeraj3071/NexusAI)** | Local-first engineering intelligence workspace for RAG, agents, source-backed Q&A, and evaluation. | Python · FastAPI · pgvector · Redis |
+| 🚘 **[AutoDiagX](https://github.com/neeraj3071/AutoDiagX)** | Vehicle diagnostics and predictive maintenance using simulated telemetry, anomaly detection, and an AI copilot. | Python · Kafka · FastAPI · React |
+| 📡 **[AutoStream](https://github.com/neeraj3071/AutoStream-Real-Time-Vehicle-Data-Platform)** | Real-time vehicle data platform with streaming, APIs, and observability. | Kafka · PostgreSQL · Redis · Grafana |
+| ⚙️ **[Distributed Task Scheduler](https://github.com/neeraj3071/Distributed-Task-Scheduler)** | Event-driven task orchestration with workers, retries, and dead-letter handling. | Spring Boot · Kafka · PostgreSQL |
+| 🔎 **[Codebase Intelligence](https://github.com/neeraj3071/AI-GitHub-Codebase-Intelligence-System)** | Retrieval-augmented codebase search and conversational repository intelligence. | Spring Boot · Next.js · Kafka |
+| 🤖 **[AI ChatBot](https://github.com/neeraj3071/AI-ChatBot)** | Full-stack conversational AI application. | Spring Boot · React · Gemini |
+
+## Toolbox
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:667eea,100:764ba2&height=200&section=header&text=Neeraj%20Saini&fontSize=45&fontColor=ffffff&animation=fadeIn"/>
+**Languages**
 
+<img alt="Java, Python, TypeScript, JavaScript, C++, C# and Bash" src="https://skillicons.dev/icons?i=java,py,ts,js,cpp,cs,bash&theme=dark" />
+
+**Backend & frontend**
+
+<img alt="Spring, FastAPI, Node.js, React, Next.js, Vue and Tailwind" src="https://skillicons.dev/icons?i=spring,fastapi,nodejs,react,nextjs,vue,tailwind&theme=dark" />
+
+**Data, infrastructure & cloud**
+
+<img alt="PostgreSQL, MySQL, MongoDB, Redis, Kafka, Docker and Kubernetes" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,kafka,docker,kubernetes&theme=dark" />
 <br/>
+<img alt="AWS, Azure, Jenkins, GitHub Actions, Linux, Git and Grafana" src="https://skillicons.dev/icons?i=aws,azure,jenkins,githubactions,linux,git,grafana&theme=dark" />
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=667EEA&center=true&vCenter=true&width=600&lines=Full-Stack+Engineer;Backend+Specialist;Microservices+%7C+Cloud+%7C+AI"/>
+**AI & machine learning**
 
-<br/><br/>
-
-<a href="https://github.com/neeraj3071">
-<img src="https://komarev.com/ghpvc/?username=neeraj3071&label=Profile%20Views&color=764ba2&style=flat-square"/>
-</a>
-&nbsp;
-</a>
-&nbsp;
-<a href="https://github.com/neeraj3071?tab=followers">
-<img src="https://img.shields.io/github/followers/neeraj3071?style=flat-square&color=667eea"/>
-</a>
+<img alt="PyTorch, TensorFlow, OpenCV and scikit-learn" src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" />
 
 </div>
 
----
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3"/>
-
-<!-- TERMINAL INTRO -->
+## GitHub activity
 
 <div align="center">
 
-```
-> whoami
-Neeraj Saini
+<img width="49%" alt="Neeraj's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=neeraj3071&show_icons=true&hide_border=true&theme=github_dark&title_color=22D3EE&icon_color=22D3EE" />
+<img width="49%" alt="Neeraj's GitHub streak" src="https://streak-stats.demolab.com?user=neeraj3071&theme=github-dark-blue&hide_border=true&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" />
 
-> status
-MS CS @ University of Michigan–Dearborn | GPA: 3.96
-
-> experience
-Ex-Software Development Engineer @ Reliance Jio
-
-> focus
-Building scalable backend systems, microservices & cloud-native apps
-```
-
-</div>
-
----
-
-## 👤 ABOUT ME
-
-<table>
-<tr>
-<td width="55%" valign="top">
-
-```yaml
-name: Neeraj Saini
-role: Full-Stack Engineer
-
-areas_of_expertise:
-  - Backend Engineering
-  - Microservices Architecture
-  - System Design
-  - Cloud Computing
-  - AI Integration
-
-currently_building:
-  - Distributed Systems
-  - Real-time Applications
-  - AI-powered Platforms
-
-life_philosophy: "Build scalable systems. Automate everything."
-```
-
-</td>
-
-<td width="45%" valign="top">
-
-### 🚀 Current Focus
-
-- 🔬 Scalable Backend Systems  
-- ☁️ Cloud-Native Development  
-- ⚡ Performance Optimization  
-- 🤖 AI Integrations  
-- 🌟 Open Source  
-
-<br/>
-
-### 💡 Quick Facts
-
-- 🎓 GPA: 3.96  
-- 🏢 Ex-SDE @ Jio  
-- 🚀 30+ Microservices  
-- 📈 Performance-driven engineer  
-
-</td>
-</tr>
-</table>
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3"/>
-
-## 🏆 ACHIEVEMENTS
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=neeraj3071&theme=discord&no-frame=true&no-bg=true&column=7"/>
-
-</div>
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3"/>
-
-## 📊 GITHUB ANALYTICS
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=neeraj3071&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=neeraj3071&theme=tokyonight&hide_border=true"/>
-
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=neeraj3071&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=neeraj3071&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3"/>
-
-## 🎮 CONTRIBUTION SHOWCASE
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/platane/platane/output/github-contribution-grid-snake.svg"/>
-
-<br/>
-
-<sub>👾 Watch contributions come alive!</sub>
-
-</div>
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3"/>
-
-## ⚡ TECH STACK
-
-### 💻 Languages
-<p align="center">
-<img src="https://skillicons.dev/icons?i=java,python,cpp,js,ts,kotlin,c"/>
-</p>
-
-### 🤖 AI & ML
-<p align="center">
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn"/>
-</p>
-
-### 🌐 Web Development
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,flask"/>
-</p>
-
-### 🗄️ Databases
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis"/>
-</p>
-
-### 🔧 Tools & Platforms
-<p align="center">
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,git,linux,aws,azure"/>
-</p>
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3"/>
-
-## ⚡ CURRENTLY WORKING ON
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/🚀_Microservices-Scalable_Systems-667eea?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/☁️_Cloud-Native-Apps-764ba2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/🤖_AI-Integration-f093fb?style=for-the-badge"/>
-
-</div>
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3"/>
-
-## 🌐 CONNECT WITH ME
-
-<div align="center">
-
-<a href="https://github.com/neeraj3071">
-<img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github"/>
-</a>
-
-<a href="https://linkedin.com/in/neerajsaini07">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="https://instagram.com/neerxj._.7">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram"/>
-</a>
-
-<a href="mailto:neerajsa@umich.edu">
-<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail"/>
-</a>
-
-</div>
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&height=3"/>
-
-## 💭 RANDOM DEV QUOTE
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+<a href="https://github.com/neeraj3071?tab=repositories"><img alt="Contribution activity graph" width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=neeraj3071&theme=github-compact&hide_border=true&area=true" /></a>
 
 </div>
 
@@ -237,6 +71,10 @@ life_philosophy: "Build scalable systems. Automate everything."
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:764ba2,100:667eea&height=120&section=footer"/>
+**Always learning. Always building.**
+
+Have an interesting engineering problem or open-source idea? [Let's connect.](https://www.linkedin.com/in/neerajsaini07/)
+
+<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E7490,100:22D3EE&height=90&section=footer" />
 
 </div>
