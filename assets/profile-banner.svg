@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+<title id="title">Neeraj Saini</title>
+<desc id="desc">Software engineer specializing in backend and AI systems. Navy and cyan engineering-themed banner.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111F"/><stop offset=".6" stop-color="#10283C"/><stop offset="1" stop-color="#0D5264"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#0E7490"/><stop offset="1" stop-color="#67E8F9"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M 32 0 H 0 V 32" fill="none" stroke="#BAE6FD" stroke-width="1" opacity=".07"/></pattern>
+  <radialGradient id="glow"><stop stop-color="#22D3EE" stop-opacity=".2"/><stop offset="1" stop-color="#22D3EE" stop-opacity="0"/></radialGradient>
+  <clipPath id="clip"><rect width="1200" height="260" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="260" fill="url(#bg)"/>
+  <rect width="1200" height="260" fill="url(#grid)"/>
+  <ellipse cx="1020" cy="125" rx="320" ry="230" fill="url(#glow)"/>
+  <path d="M0 258 H1200" stroke="url(#accent)" stroke-width="5"/>
+  <rect x="56" y="46" width="4" height="168" rx="2" fill="#22D3EE"/>
+  <g font-family="system-ui, Segoe UI, Arial, sans-serif">
+    <text x="84" y="75" fill="#67E8F9" font-size="15" font-weight="600" letter-spacing="4">SOFTWARE ENGINEER</text>
+    <text x="80" y="145" fill="#F8FAFC" font-size="64" font-weight="750" letter-spacing="-1.5">Neeraj Saini</text>
+    <text x="85" y="185" fill="#C7E9F4" font-size="21" font-weight="400">Backend systems · Distributed architecture · AI</text>
+  </g>
+  <g fill="none" stroke="#67E8F9" stroke-width="1.5" opacity=".5" stroke-linejoin="round">
+    <path d="M735 66H800L850 116H940L985 71H1138"/>
+    <path d="M735 190H810L850 150H940L985 195H1138"/>
+    <path d="M890 24V70L925 105V160L890 195V236"/>
+    <path d="M1030 24V90L1064 124V142L1030 176V236"/>
+    <path d="M800 66V190M985 71V195"/>
+  </g>
+  <g fill="#0B2335" stroke="#67E8F9" stroke-width="2">
+    <circle cx="800" cy="66" r="6"/><circle cx="800" cy="190" r="6"/>
+    <circle cx="985" cy="71" r="6"/><circle cx="985" cy="195" r="6"/>
+    <circle cx="1138" cy="71" r="5"/><circle cx="1138" cy="195" r="5"/>
+    <rect x="850" y="105" width="90" height="55" rx="10"/>
+    <rect x="1044" y="112" width="56" height="43" rx="8"/>
+  </g>
+  <g fill="#67E8F9"><circle cx="866" cy="132" r="3"/><circle cx="881" cy="132" r="3"/><circle cx="896" cy="132" r="3"/><circle cx="911" cy="132" r="3"/><circle cx="926" cy="132" r="3"/><circle cx="1072" cy="133" r="5"/></g>
+</g>
+</svg>
