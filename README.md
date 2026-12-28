@@ -1,71 +1,59 @@
 <div align="center">
 
-<img width="100%" alt="Neeraj Saini — Software Engineer | Backend systems, distributed architecture, AI" src="assets/profile-banner.svg" />
+<img src="assets/profile-banner.svg" width="100%" alt="Neeraj Saini — Software Engineer. Backend systems, distributed architecture, AI." />
 
-## Engineering systems that connect data, software, and the real world.
-
-Backend engineering · Distributed systems · AI engineering · Connected vehicles
-
-<a href="https://neerajsaini-portfolio.netlify.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=vercel&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/neerajsaini07/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0969DA?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="https://github.com/neeraj3071?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/Repositories-30363D?style=for-the-badge&logo=github&logoColor=white"></a>
+<a href="https://neerajsaini-portfolio.netlify.app/"><img src="assets/link-0.svg" width="32%" alt="Portfolio: View my work" /></a>
+<a href="https://www.linkedin.com/in/neerajsaini07/"><img src="assets/link-1.svg" width="32%" alt="LinkedIn: Let's connect" /></a>
+<a href="https://github.com/neeraj3071?tab=repositories"><img src="assets/link-2.svg" width="32%" alt="GitHub: All repositories" /></a>
 
 </div>
 
 ## About me
 
-I'm a software engineer with experience across enterprise backend systems, automotive software, and applied research. I enjoy turning complex workflows into reliable, developer-friendly products.
+I build software that connects data, intelligence, and the real world. My experience spans enterprise backend systems, automotive engineering tools, applied research, and AI-powered platforms.
 
-- **Today:** Building digital tools and exploring AI-powered engineering workflows.
-- **Previously:** Software Development Engineer at Reliance Jio, building and improving 30+ microservices; Graduate Research Assistant at the University of Michigan–Dearborn.
-- **Education:** M.S. in Computer and Information Science, University of Michigan–Dearborn · GPA **3.96/4.00**.
-- **Interests:** Event-driven architecture, real-time data, distributed systems, and AI agents.
+<img src="assets/highlights.svg" width="100%" alt="3.96 master's GPA; 30+ microservices at Reliance Jio; AI and mobility engineering." />
 
-## Selected projects
+- **Currently:** Building digital engineering tools and exploring AI-powered workflows.
+- **Previously:** Software Development Engineer at Reliance Jio and Graduate Research Assistant at the University of Michigan–Dearborn.
+- **Education:** M.S. in Computer and Information Science, University of Michigan–Dearborn.
+- **Interests:** Distributed systems, real-time data, cloud-native software, and AI agents.
 
-| Project | What it does | Core technologies |
-|:--|:--|:--|
-| 🧠 **[NexusAI](https://github.com/neeraj3071/NexusAI)** | Local-first engineering intelligence workspace for RAG, agents, source-backed Q&A, and evaluation. | Python · FastAPI · pgvector · Redis |
-| 🚘 **[AutoDiagX](https://github.com/neeraj3071/AutoDiagX)** | Vehicle diagnostics and predictive maintenance using simulated telemetry, anomaly detection, and an AI copilot. | Python · Kafka · FastAPI · React |
-| 📡 **[AutoStream](https://github.com/neeraj3071/AutoStream-Real-Time-Vehicle-Data-Platform)** | Real-time vehicle data platform with streaming, APIs, and observability. | Kafka · PostgreSQL · Redis · Grafana |
-| ⚙️ **[Distributed Task Scheduler](https://github.com/neeraj3071/Distributed-Task-Scheduler)** | Event-driven task orchestration with workers, retries, and dead-letter handling. | Spring Boot · Kafka · PostgreSQL |
-| 🔎 **[Codebase Intelligence](https://github.com/neeraj3071/AI-GitHub-Codebase-Intelligence-System)** | Retrieval-augmented codebase search and conversational repository intelligence. | Spring Boot · Next.js · Kafka |
-| 🤖 **[AI ChatBot](https://github.com/neeraj3071/AI-ChatBot)** | Full-stack conversational AI application. | Spring Boot · React · Gemini |
+## Featured work
 
-## Toolbox
+A selection of my projects across AI, connected vehicles, and scalable systems.
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/neeraj3071/NexusAI"><img src="assets/projects/nexusai.svg" width="100%" alt="NexusAI" /></a><br/><a href="https://github.com/neeraj3071/NexusAI"><strong>NexusAI</strong></a><br/>Local-first engineering workspace for source-backed answers, RAG, agents, and evaluation.</td>
+<td width="50%" valign="top"><a href="https://github.com/neeraj3071/AutoDiagX"><img src="assets/projects/autodiagx.svg" width="100%" alt="AutoDiagX" /></a><br/><a href="https://github.com/neeraj3071/AutoDiagX"><strong>AutoDiagX</strong></a><br/>Predictive maintenance, simulated telemetry, fault detection, and an AI copilot.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/neeraj3071/AutoStream-Real-Time-Vehicle-Data-Platform"><img src="assets/projects/autostream.svg" width="100%" alt="AutoStream" /></a><br/><a href="https://github.com/neeraj3071/AutoStream-Real-Time-Vehicle-Data-Platform"><strong>AutoStream</strong></a><br/>Distributed vehicle telemetry platform with stream processing, APIs, and observability.</td>
+<td width="50%" valign="top"><a href="https://github.com/neeraj3071/Distributed-Task-Scheduler"><img src="assets/projects/scheduler.svg" width="100%" alt="Task Scheduler" /></a><br/><a href="https://github.com/neeraj3071/Distributed-Task-Scheduler"><strong>Task Scheduler</strong></a><br/>Event-driven DAG execution with workers, retries, and dead-letter handling.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/neeraj3071/AI-GitHub-Codebase-Intelligence-System"><img src="assets/projects/codebase.svg" width="100%" alt="Codebase Intelligence" /></a><br/><a href="https://github.com/neeraj3071/AI-GitHub-Codebase-Intelligence-System"><strong>Codebase Intelligence</strong></a><br/>Retrieval-augmented codebase search and conversational repository intelligence.</td>
+<td width="50%" valign="top"><a href="https://github.com/neeraj3071/AI-ChatBot"><img src="assets/projects/chatbot.svg" width="100%" alt="AI ChatBot" /></a><br/><a href="https://github.com/neeraj3071/AI-ChatBot"><strong>AI ChatBot</strong></a><br/>Full-stack conversational AI application using Gemini, Spring Boot, and React.</td>
+</tr>
+</table>
 
-**Languages**
+<div align="center"><a href="https://github.com/neeraj3071?tab=repositories"><strong>Explore all repositories →</strong></a></div>
 
-<img alt="Java, Python, TypeScript, JavaScript, C++, C# and Bash" src="https://skillicons.dev/icons?i=java,py,ts,js,cpp,cs,bash&theme=dark" />
+## Engineering toolkit
 
-**Backend & frontend**
-
-<img alt="Spring, FastAPI, Node.js, React, Next.js, Vue and Tailwind" src="https://skillicons.dev/icons?i=spring,fastapi,nodejs,react,nextjs,vue,tailwind&theme=dark" />
-
-**Data, infrastructure & cloud**
-
-<img alt="PostgreSQL, MySQL, MongoDB, Redis, Kafka, Docker and Kubernetes" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,kafka,docker,kubernetes&theme=dark" />
-<br/>
-<img alt="AWS, Azure, Jenkins, GitHub Actions, Linux, Git and Grafana" src="https://skillicons.dev/icons?i=aws,azure,jenkins,githubactions,linux,git,grafana&theme=dark" />
-
-**AI & machine learning**
-
-<img alt="PyTorch, TensorFlow, OpenCV and scikit-learn" src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" />
-
-</div>
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | `Java` · `Python` · `TypeScript` · `JavaScript` · `C++` · `C#` · `Bash` |
+| **Backend & APIs** | `Spring Boot` · `FastAPI` · `Node.js` · `REST` · `Kafka` |
+| **Frontend** | `React` · `Next.js` · `Vue` · `Tailwind CSS` |
+| **Data & streaming** | `PostgreSQL` · `MySQL` · `MongoDB` · `Redis` · `pgvector` |
+| **Cloud & DevOps** | `AWS` · `Azure` · `Docker` · `Kubernetes` · `Jenkins` · `GitHub Actions` · `Linux` · `Grafana` |
+| **AI & ML** | `PyTorch` · `TensorFlow` · `OpenCV` · `scikit-learn` · `RAG` · `AI agents` |
 
 ## GitHub activity
 
-<div align="center">
-
-<img width="49%" alt="Neeraj's GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=neeraj3071&show_icons=true&hide_border=true&theme=github_dark&title_color=22D3EE&icon_color=22D3EE" />
-<img width="49%" alt="Neeraj's GitHub streak" src="https://streak-stats.demolab.com?user=neeraj3071&theme=github-dark-blue&hide_border=true&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" />
-
-<a href="https://github.com/neeraj3071?tab=repositories"><img alt="Contribution activity graph" width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=neeraj3071&theme=github-compact&hide_border=true&area=true" /></a>
-
-</div>
+Explore my [contribution history](https://github.com/neeraj3071?tab=overview) and [public repositories](https://github.com/neeraj3071?tab=repositories). My live contribution calendar is below this README.
 
 ---
 
@@ -73,7 +61,6 @@ I'm a software engineer with experience across enterprise backend systems, autom
 
 **Always learning. Always building.**
 
-Have an interesting engineering problem or open-source idea? [Let's connect.](https://www.linkedin.com/in/neerajsaini07/)
-
+[Portfolio](https://neerajsaini-portfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/neerajsaini07/)
 
 </div>
